@@ -213,3 +213,10 @@ figure.chart { position: relative; margin: 2.25rem 0; padding: 1.1rem 1.1rem .8r
 @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } .stat b { font-size: 1.6rem; } }
 .methods { background: var(--surface); border-radius: 14px; padding: 1rem 1.3rem; margin-top: 2.5rem; font-size: .92rem; }
 .methods summary { cursor: pointer; font-weight: 600; color: var(--text); }
+
+/* static figures (images with light/dark variants) */
+figure.figure { margin: 2rem 0; }
+figure.figure img { display: block; width: 100%; border-radius: 12px; }
+figure.figure .fig-title { font-weight: 600; font-size: .95rem; color: var(--text); margin: 0 0 .2rem; }
+figure.figure .fig-sub { font-size: .85rem; color: var(--muted); margin: 0 0 .7rem; }
+figure.figure figcaption.fig-note { font-size: .8rem; color: var(--muted); margin-top: .6rem; }
