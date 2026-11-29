@@ -4,6 +4,7 @@ summary: "Scientists listen to the sky for signals from other civilisations. I t
 category: space
 tags: [SETI, Voyager, radio, data]
 charts: true
+image: /assets/img/posts/seti-voyager-card.png
 description: "Using real Breakthrough Listen data, we find Voyager 1's radio signal among a million channels, and see the three clues that separate a human-made signal from natural noise."
 ---
 
