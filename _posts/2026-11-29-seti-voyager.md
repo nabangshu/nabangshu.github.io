@@ -1,5 +1,5 @@
 ---
-title: "What would an alien signal look like? Practising on Voyager 1"
+title: "What would an alien signal look like? Study of Voyager 1"
 summary: "Scientists listen to the sky for signals from other civilisations. I took real data from one of these searches and found a spacecraft 20 billion km away."
 category: space
 tags: [SETI, Voyager, radio, data]
